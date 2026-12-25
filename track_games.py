@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 import os
 import re
 import requests
+import statistics
 
 TOP_N = 300
 DATA_DIR = "data"
@@ -99,15 +100,11 @@ def extract_words(title):
     return {w for w in words if w not in STOP_WORDS}
 
 
-def format_pair_cell(item):
-    if not item:
-        return ""
-    safe_name = item["name"].replace("|", "/")
-    return (
-        f"**#{item['rank']} {safe_name}** — "
-        f"{item['playing']:,} playing | {item['genre']} | "
-        f"Creator: {item['creator_name'] or 'N/A'}"
-    )
+def clean_cell(text, max_len=28):
+    cleaned = str(text or "—").replace("|", "/").replace("\n", " ").strip()
+    if len(cleaned) > max_len:
+        return cleaned[: max_len - 1] + "…"
+    return cleaned
 
 
 def main():
@@ -115,6 +112,7 @@ def main():
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.isoformat()
     date_str = now_dt.strftime("%Y-%m-%d")
+    time_label = now_dt.strftime("%Y-%m-%d %H:%M UTC")
 
     games_file = os.path.join(DATA_DIR, f"games_{date_str}.csv")
     overview_file = os.path.join(DATA_DIR, "overview_latest.md")
@@ -160,7 +158,7 @@ def main():
             up = v.get("upVotes", "") if v else ""
             down = v.get("downVotes", "") if v else ""
             like_pct = (
-                round((up / (up + down)) * 100, 2)
+                round((up / (up + down)) * 100, 1)
                 if isinstance(up, int) and isinstance(down, int) and (up + down) > 0
                 else ""
             )
@@ -199,36 +197,71 @@ def main():
             for w in extract_words(name):
                 word_counts[w] += 1
 
-    total_players = sum(r["playing"] for r in records)
-    avg_players = round(total_players / total, 1) if total else 0
+    player_counts = [r["playing"] for r in records]
+    total_players = sum(player_counts)
+    avg_players = round(total_players / total) if total else 0
+    median_players = round(statistics.median(player_counts)) if player_counts else 0
+    top_game = records[0] if records else {"name": "—", "playing": 0}
 
     lines = [
-        "# Top 300 Roblox Games — General Overview",
-        f"**Updated (UTC):** `{now_iso}`",
-        f"**Total Active Players (Top {total}):** `{total_players:,}` (Avg: `{avg_players:,}`)",
+        "# Top 300 Roblox Games Overview",
+        f"**Last Updated:** `{time_label}`",
         "",
-        "## Genre Breakdown",
+        "| Metric | Value |",
+        "| :--- | ---: |",
+        f"| Total Active Players (Top {total}) | {total_players:,} |",
+        f"| Average Players per Game | {avg_players:,} |",
+        f"| Median Players per Game | {median_players:,} |",
+        f"| #1 Game | {clean_cell(top_game['name'], 32)} ({top_game['playing']:,}) |",
+        "",
+        "## Genre Breakdown & Top Title Keywords",
+        "| Genre | Games | % | Keyword | Games | % |",
+        "| :--- | ---: | ---: | :--- | ---: | ---: |",
     ]
-    for g, c in genre_counts.most_common():
-        pct = round((c / total) * 100, 2) if total else 0
-        lines.append(f"- **{g}:** {c} games ({pct}%)")
 
-    lines.extend(["", "## Top Title Keywords"])
-    for w, c in word_counts.most_common(15):
-        pct = round((c / total) * 100, 2) if total else 0
-        lines.append(f"- **{w}:** {c} games ({pct}%)")
+    top_genres = genre_counts.most_common(12)
+    top_words = word_counts.most_common(12)
+    rows_count = max(len(top_genres), len(top_words))
+    for i in range(rows_count):
+        if i < len(top_genres):
+            g, gc = top_genres[i]
+            g_pct = f"{(gc / total) * 100:.1f}%"
+            g_cols = f"| {clean_cell(g, 18)} | {gc} | {g_pct} "
+        else:
+            g_cols = "| | | "
+
+        if i < len(top_words):
+            w, wc = top_words[i]
+            w_pct = f"{(wc / total) * 100:.1f}%"
+            w_cols = f"| {w} | {wc} | {w_pct} |"
+        else:
+            w_cols = "| | | |"
+
+        lines.append(g_cols + w_cols)
 
     lines.extend([
         "",
-        "## Top 300 (Two-Column View)",
-        "| Left Slot | Right Slot |",
-        "| --- | --- |",
+        "## Top 300 Games (Two-Column Table)",
+        "| # | Game | Players | Genre | # | Game | Players | Genre |",
+        "| ---: | :--- | ---: | :--- | ---: | :--- | ---: | :--- |",
     ])
 
     for i in range(0, len(records), 2):
-        left = format_pair_cell(records[i])
-        right = format_pair_cell(records[i + 1]) if i + 1 < len(records) else ""
-        lines.append(f"| {left} | {right} |")
+        left = records[i]
+        l_str = (
+            f"| **{left['rank']}** | {clean_cell(left['name'])} "
+            f"| {left['playing']:,} | {clean_cell(left['genre'], 14)} "
+        )
+        if i + 1 < len(records):
+            right = records[i + 1]
+            r_str = (
+                f"| **{right['rank']}** | {clean_cell(right['name'])} "
+                f"| {right['playing']:,} | {clean_cell(right['genre'], 14)} |"
+            )
+        else:
+            r_str = "| | | | |"
+
+        lines.append(l_str + r_str)
 
     md_text = "\n".join(lines) + "\n"
     with open(overview_file, "w", encoding="utf-8") as f:
@@ -239,7 +272,7 @@ def main():
         with open(summary_path, "a", encoding="utf-8") as f:
             f.write(md_text)
 
-    print(f"Saved {total} games and overview at {now_iso}")
+    print(f"Saved {total} games and clean overview at {now_iso}")
 
 
 if __name__ == "__main__":
