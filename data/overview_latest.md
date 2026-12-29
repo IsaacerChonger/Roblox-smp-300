@@ -1,179 +1,179 @@
 # Top 300 Roblox Games Overview
-**Last Updated:** `2026-12-29 09:44 UTC`
+**Last Updated:** `2026-12-29 10:43 UTC`
 
 | Metric | Value |
 | :--- | ---: |
-| Total Active Players (Top 300) | 8,740,350 |
-| Average Players per Game | 29,134 |
-| Median Players per Game | 9,321 |
-| #1 Game | [FREE 🎁] Blox Fruits (916,020) |
+| Total Active Players (Top 300) | 9,138,442 |
+| Average Players per Game | 30,461 |
+| Median Players per Game | 9,692 |
+| #1 Game | [FREE 🎁] Blox Fruits (964,529) |
 
 ## Genre Breakdown & Top Title Keywords
 | Genre | Games | % | Keyword | Games | % |
 | :--- | ---: | ---: | :--- | ---: | ---: |
-| Unknown | 280 | 93.3% | tower | 14 | 4.7% |
-| All | 15 | 5.0% | anime | 12 | 4.0% |
-| Horror | 2 | 0.7% | christmas | 11 | 3.7% |
-| Fighting | 2 | 0.7% | simulator | 10 | 3.3% |
-| Adventure | 1 | 0.3% | xmas | 10 | 3.3% |
-| | | | ragdoll | 9 | 3.0% |
+| Unknown | 300 | 100.0% | tower | 16 | 5.3% |
+| | | | anime | 12 | 4.0% |
+| | | | christmas | 11 | 3.7% |
+| | | | simulator | 10 | 3.3% |
+| | | | ragdoll | 10 | 3.3% |
+| | | | xmas | 9 | 3.0% |
 | | | | duels | 8 | 2.7% |
 | | | | world | 7 | 2.3% |
 | | | | defense | 7 | 2.3% |
 | | | | build | 7 | 2.3% |
-| | | | soccer | 6 | 2.0% |
 | | | | escape | 6 | 2.0% |
+| | | | arena | 6 | 2.0% |
 
 ## Top 300 Games (Two-Column Table)
 | # | Game | Players | Genre | # | Game | Players | Genre |
 | ---: | :--- | ---: | :--- | ---: | :--- | ---: | :--- |
-| **1** | [FREE 🎁] Blox Fruits | 916,020 | Unknown | **2** | Anime Pixel Legends | 709,024 | Unknown |
-| **3** | Steal An Egg | 711,679 | All | **4** | Brookhaven 🎁RP | 338,128 | Unknown |
-| **5** | [🎄] Adopt Me! | 284,963 | Unknown | **6** | Bee Swarm Simulator | 212,674 | Unknown |
-| **7** | 99 Nights in the Forest 🔦 | 209,841 | All | **8** | RIVALS | 194,494 | Unknown |
-| **9** | Murder Mystery 2 | 194,537 | Horror | **10** | Chop a Tree and Grow an Egg… | 177,231 | Unknown |
-| **11** | Fisch🎄[✨MERRYLIGHT] | 172,240 | Unknown | **12** | Snipe For Animals | 96,781 | Unknown |
-| **13** | [❄️UPD] Fish It! 🐟 | 96,327 | Unknown | **14** | [🧸] Roburbia [TODDLER UPDAT… | 93,843 | Unknown |
-| **15** | Steal an Anime Pack | 93,364 | Unknown | **16** | Thrift Off! | 92,580 | Unknown |
-| **17** | Hyper Realistic Ragdoll | 92,367 | Unknown | **18** | 🎁 Dandy's World [Christmas] | 84,195 | Unknown |
-| **19** | The Strongest Battlegrounds | 84,390 | Fighting | **20** | One Block Horrors But Gun | 76,239 | Unknown |
-| **21** | 🎄 [SPOOKMAS] Pet Simulator … | 71,450 | Unknown | **22** | Steal a Brainrot | 67,364 | Unknown |
-| **23** | Volleyball Legends | 66,321 | Unknown | **24** | [🎅GAMEPASS RETURN]🎄Evade🎁 | 63,466 | Horror |
-| **25** | Jujutsu Shenanigans | 60,584 | Unknown | **26** | [⏰UPDATE📖] Anime Adventures | 59,020 | Unknown |
-| **27** | [🎁 CHRISTMAS] Violence Dist… | 56,426 | Unknown | **28** | Catalog Avatar Creator | 54,483 | All |
-| **29** | [⏪REWIND] Toilet Tower Defe… | 53,150 | Unknown | **30** | [⛄] Grow a Garden 🌶️ | 53,106 | Unknown |
-| **31** | Throw An Egg Into Space | 52,777 | Unknown | **32** | คนใต้เนทีฟ - Native Souther… | 50,754 | Unknown |
-| **33** | Fling Things and People | 48,816 | Unknown | **34** | [Pt 2] Horror Stories [The … | 47,159 | All |
-| **35** | [👁️STALKER] Forsaken | 42,661 | Unknown | **36** | 🎁Road to Area 51 | 40,953 | Unknown |
-| **37** | [🎄] Voxel Wars | 39,718 | Unknown | **38** | Sol's RNG x Ado [ XMAS UPDA… | 39,572 | Unknown |
-| **39** | [SALE 🎁] Dress To Impress | 39,284 | Unknown | **40** | Build Your World! 🔨 | 36,994 | Unknown |
-| **41** | [🎁] The Last Train [Anomaly] | 34,488 | Unknown | **42** | Build a Bakery 🥐 | 32,976 | Unknown |
-| **43** | LifeTogether 🏠 RP | 32,838 | Unknown | **44** | [❄️] Crash Down a Hill ⛰️ | 32,722 | Unknown |
-| **45** | (EVENT x BIG UPDATE 🎉) Drag… | 31,828 | Unknown | **46** | Berry Avenue 🏠 RP | 28,681 | Unknown |
-| **47** | 💰 Sneaky Thief [🎁] | 28,545 | Unknown | **48** | Driving Empire [🎁WINTERFEST… | 28,358 | Adventure |
-| **49** | DON'T TRUST YOUR FRIENDS [S… | 27,126 | Unknown | **50** | Siren: INVASION | 26,145 | Unknown |
-| **51** | [CHRISTMAS!] Practical Bask… | 25,927 | Unknown | **52** | ❄️ Horror One Block [GUNS] | 26,019 | All |
-| **53** | untitled monkey game | 25,119 | Unknown | **54** | [UPD! 🚀] Build an AI | 24,901 | Unknown |
-| **55** | GOOF [CHAPTER 2] | 24,215 | Unknown | **56** | ❄️ Attack on Titan Revoluti… | 23,928 | Unknown |
-| **57** | Huss Valley [🦸‍♂️ vs Anime] | 23,915 | Unknown | **58** | BlockSpin 🔪 | 23,414 | Unknown |
-| **59** | 🎃 KRN: Crosshair | 23,320 | Unknown | **60** | Voxel Building Sandbox 🔨 | 23,174 | Unknown |
-| **61** | [❄️] Reverse Tower Defense | 22,050 | Unknown | **62** | [❄️] Dead Rails | 21,391 | Unknown |
-| **63** | Mukbang Game [XMAS]🎁🎄! | 21,316 | Unknown | **64** | [FPS] One Tap | 21,151 | Unknown |
-| **65** | Patrol Sim | 20,788 | Unknown | **66** | [UPD 3.1] Ragdoll Prison | 20,374 | Unknown |
-| **67** | [🎄] Illegal Soccer | 20,043 | Unknown | **68** | [❄️] Ragdoll Soccer | 19,985 | Unknown |
-| **69** | [🐉UPDATE❄️] Universal Tower… | 19,817 | Unknown | **70** | Tower of Hell | 19,607 | Unknown |
-| **71** | [☃️S18] BedWars | 19,352 | Unknown | **72** | Dubai 🏡 RP [ADOPT A BABY! 👶] | 19,046 | Unknown |
-| **73** | [🎄] Lethal Ape Experience | 19,006 | Unknown | **74** | [🎄XMAS] Hideout | 18,895 | Unknown |
-| **75** | Slay or Nay 💅 | 18,690 | Unknown | **76** | Tower Defense Simulator | 18,446 | Unknown |
-| **77** | PorePop! Removes Blackheads… | 17,985 | Unknown | **78** | 🎁 Creatures of Sonaria 🎄 Su… | 17,892 | Unknown |
-| **79** | 13 Days to Escape | 17,736 | Unknown | **80** | 3008 [2.75] | 17,178 | Unknown |
-| **81** | 100% MURDERER | 16,651 | Unknown | **82** | 🚨BARRY'S PRISON RUN! 🔥 [MEG… | 16,533 | Unknown |
-| **83** | obby but you shrink every s… | 16,513 | Unknown | **84** | ❄️[DUELS] Murderers VS Sher… | 16,167 | Unknown |
-| **85** | [SECRET LAB🧪] Half Punch | 16,144 | Unknown | **86** | Clean a Pool!💦 | 16,044 | Unknown |
-| **87** | [🎁ULTIMATES!] Hypershot | 15,940 | Unknown | **88** | Unstable SMP FFA | 15,934 | Unknown |
-| **89** | Cross Country 🚗 [Road Trip] | 15,811 | Unknown | **90** | [❄️CHRISTMAS🎁] Anime Crusad… | 15,801 | Unknown |
-| **91** | 🛍️ My Avatar! | 15,732 | Unknown | **92** | survive simulator | 15,702 | Unknown |
-| **93** | Scientists reveal the hi | 15,342 | Unknown | **94** | [❄️] BloxStrike | 15,020 | Unknown |
-| **95** | [🎅] Squid Game X | 14,764 | Unknown | **96** | Blade Ball | 14,718 | Unknown |
-| **97** | [SBR] STAND OUT | 14,676 | Unknown | **98** | [❄️] KNIFE DUELS | 14,674 | Unknown |
-| **99** | [📸PICTURE DAY] Be a teacher! | 14,590 | Unknown | **100** | [🎄 CHRISTMAS] Raise a Baby … | 13,638 | Unknown |
-| **101** | Real Plane Damage [CRASH PH… | 13,536 | Unknown | **102** | [🎄] Board Of Hell | 13,222 | Unknown |
-| **103** | Destroy Planets for Powers! | 13,069 | Unknown | **104** | 100 Days at Sea | 12,725 | Unknown |
-| **105** | [X2🎄XMAS☃️]💥Super Power Tra… | 12,466 | Unknown | **106** | [CHAPTER 2] NIGHT WITH OPAH | 12,397 | Unknown |
-| **107** | Gacha Online ❄️ RP | 12,261 | Unknown | **108** | Real Physics Destruction | 12,232 | Unknown |
-| **109** | Moped Drag [UPDATE 🏍️] | 12,198 | Unknown | **110** | 🎄 Timebomb Duels [Alpha] | 11,788 | Unknown |
-| **111** | 50 Player Musical Chairs | 11,692 | Unknown | **112** | [🎄XMAS] Skibidi Tower Defen… | 11,653 | Unknown |
-| **113** | Dreamville 🏡 RP [Winter! ❄️] | 11,591 | Unknown | **114** | MVSD / Murderers VS Sheriff… | 11,523 | Unknown |
-| **115** | [WINTER] Dummy Lab❄️ | 11,495 | Unknown | **116** | [X15] +1 Speed Keyboard Esc… | 11,464 | Unknown |
-| **117** | [🎄] Animal Hospital (Anomal… | 11,424 | Unknown | **118** | Kaiju Alpha | 11,417 | Unknown |
-| **119** | Realistic Bike Crashes | 11,377 | Unknown | **120** | ☃️Flee the Facility🍭 | 11,355 | Unknown |
-| **121** | [🎄] 🧈 Stack A Butter Squish… | 11,254 | Unknown | **122** | Stay the Night | 11,152 | Unknown |
-| **123** | [UPD🎄] Knife VS Gun DUELS | 11,110 | Unknown | **124** | [UPD🎅] Slap Volleyball! | 10,939 | Unknown |
-| **125** | 🎀 Catalog Avatar Runway | 10,932 | Unknown | **126** | Trending Emote Dance | 10,917 | Unknown |
-| **127** | [❄️ MARBLES] Ink Game | 10,520 | Unknown | **128** | Roll for Cars [🏎️] | 10,193 | Unknown |
-| **129** | Flip for Profit [Auctions 🎩] | 10,184 | Unknown | **130** | portal tag | 10,157 | Unknown |
-| **131** | ABA | 10,134 | Unknown | **132** | Re://Adventures [UPD 1 🔥 ] | 10,125 | Unknown |
-| **133** | [ACT 0🔥] Heaven Incremental… | 10,104 | Unknown | **134** | TROLL Hug Tower | 10,033 | Unknown |
-| **135** | Steve the Craftsman | 9,986 | Unknown | **136** | [🎄] fight in a town | 9,970 | Unknown |
-| **137** | [Duels!] Block PVP | 9,935 | Unknown | **138** | Natural Disaster Survival | 9,896 | Unknown |
-| **139** | Metro Life 🎄 City RP | 9,803 | Unknown | **140** | +1 Skinny Per Step | 9,727 | Unknown |
-| **141** | a dusty trip [📜QUEST] | 9,723 | Unknown | **142** | [🎄WORKSHOP] Criminal Simula… | 9,717 | Unknown |
-| **143** | Emergency Hamburg | 9,659 | Unknown | **144** | [🛡️CLANS + UPD 5.5] Anime P… | 9,659 | Unknown |
-| **145** | Throw Food For Animals | 9,636 | Unknown | **146** | [CHRIS PRINCE] Blue Lock: R… | 9,587 | Unknown |
-| **147** | Climb Keyboard Dumpling Tow… | 9,489 | Unknown | **148** | Coded Fashion Show | 9,380 | Unknown |
-| **149** | [🎁] Drill to Earth’s Core 🌎 | 9,362 | Unknown | **150** | Baddies 💅 | 9,358 | Unknown |
-| **151** | just an innocent game | 9,284 | Unknown | **152** | [🎄] Neighbors 🔊 | 9,274 | Unknown |
-| **153** | [🎊] Deagle Arena | 9,210 | Unknown | **154** | [🌎] Crash Engine | 9,209 | Unknown |
-| **155** | FERAL 🐺 Animal Survival | 9,191 | Unknown | **156** | The Forge [🎄] | 9,170 | Unknown |
-| **157** | [❄️Xmas P2] Sniper Arena | 9,138 | Unknown | **158** | [EAGLE 🦅] untitled boxing g… | 8,992 | Unknown |
-| **159** | Don't Press The Button 7 | 8,913 | Unknown | **160** | 🎥My Movie | 8,871 | Unknown |
-| **161** | NewSmith 🏡 RP | 8,856 | Unknown | **162** | RoChess! | 8,854 | Unknown |
-| **163** | 💥 Extreme Gear Troll Tower | 8,846 | Unknown | **164** | Build A Boat For Treasure | 8,832 | Unknown |
-| **165** | DOORS 👁️ | 8,832 | Unknown | **166** | [CHRISTMAS] Guts & Blackpow… | 8,751 | Unknown |
-| **167** | [SCP-096] MM2 of The Monste… | 8,685 | Unknown | **168** | Trap and Bait | 8,588 | Unknown |
-| **169** | [KJ + VIRUS OVERLORD] Legen… | 8,585 | Unknown | **170** | [4 PLAYER🪑] Build Your Anim… | 8,584 | Unknown |
-| **171** | MOUSE [CHAPTERS 1 & 2] | 8,564 | Unknown | **172** | 🌎 In This World | 8,445 | Unknown |
-| **173** | Rideout Gang [CHAPTER 3] | 8,409 | Unknown | **174** | Anime Ability Arena | 8,367 | Unknown |
-| **175** | [💈] Barber Empire | 8,283 | Unknown | **176** | [🎄2X] Anime Dimensions | 8,246 | Unknown |
-| **177** | [🐉UPD 11 PART 1🎃] King Lega… | 8,235 | Unknown | **178** | 🔪Survive the Killer! | 8,123 | Unknown |
-| **179** | Salon de Fiestas | 8,086 | Unknown | **180** | [CHRISTMAS🎄] Shinobi Origins | 7,987 | Unknown |
-| **181** | Escape Running Head | 7,976 | Unknown | **182** | Bloody Ragdoll Physics 🩸 | 7,870 | Unknown |
-| **183** | [🎄XMAS] Ascendia Online | 7,814 | Unknown | **184** | Troll Grab Tower [FREE ESCA… | 7,748 | Unknown |
-| **185** | [🎄CHRISTMAS] Fatal Baboons | 7,693 | Unknown | **186** | [NOW] Ability Arena 💥 | 7,631 | Unknown |
-| **187** | [❄️] Find The Anomaly | 7,562 | Unknown | **188** | Team School Breakout! (TEAM… | 7,522 | Unknown |
-| **189** | Grow Wings! | 7,521 | Unknown | **190** | Superhero Arena | 7,513 | Unknown |
-| **191** | [🔥GEAR 4🔥] Grand Piece Onli… | 7,453 | Unknown | **192** | BloxNG [CRASH PHYSICS] 💥 | 7,343 | Unknown |
-| **193** | (🎄UPDATE🎁) Car Driving Indo… | 7,282 | Unknown | **194** | Secret Staycation | 7,164 | Unknown |
-| **195** | TROLL Hug Glass Bridge | 7,160 | Unknown | **196** | Clip It 😂🎬👗 | 7,157 | Unknown |
-| **197** | Jailbreak [💰] | 7,114 | Unknown | **198** | Build Your Dreams!  🔨 | 7,035 | Unknown |
-| **199** | One Block Horrors But Gun | 6,995 | Unknown | **200** | Piggy [SEASON PART II & 2XP] | 6,978 | Unknown |
-| **201** | Would You Rather: Boys & Gi… | 6,951 | Unknown | **202** | [❄️] Murder Mystery DUELS | 6,937 | Unknown |
-| **203** | A desrt [SANDBOX] | 6,931 | Unknown | **204** | [💆‍♀️] Welcome to Bloxburg | 6,923 | Unknown |
-| **205** | Main Street 🏡RP [ ❄️UPDATE ] | 6,875 | Unknown | **206** | Realistic Street Soccer | 6,763 | Unknown |
-| **207** | Ninja Civilization [SAGE MO… | 6,715 | Unknown | **208** | Fling Things and People: Mo… | 6,713 | Unknown |
-| **209** | Eleons [🎉BETA] | 6,703 | Unknown | **210** | Murderers vs Sheriffs 2 | 6,701 | Unknown |
-| **211** | [🎅XMAS] Bubble Gum Simulato… | 6,679 | Unknown | **212** | [🎁] Murder Duels | 6,671 | Unknown |
-| **213** | KILLSTREAK | 6,656 | Unknown | **214** | Ragdoll Wars! | 6,587 | Unknown |
-| **215** | Warrior Cats: Ultimate Edit… | 6,518 | Unknown | **216** | Turbo Soccer ⚽ [🎁CHRISTMAS] | 6,480 | Unknown |
-| **217** | Clean The Ballpit! | 6,446 | Unknown | **218** | [🎄 XMAS] Slap Battles👏 | 6,642 | Fighting |
-| **219** | [🎄] Zombie Rush Survival 🧟‍… | 6,420 | Unknown | **220** | [EVENT] Fish for Secret Ani… | 6,368 | Unknown |
-| **221** | [🎁XMAS] NFL Universe Footba… | 6,329 | Unknown | **222** | [🎁Christmas🎁] Southern Mudd… | 6,251 | Unknown |
-| **223** | Prison Life | 6,241 | Unknown | **224** | [⚔️SCYTHE] Dueling Grounds | 6,215 | Unknown |
-| **225** | ⛏️ My Anime Mine | 6,134 | All | **226** | [HEIST] San Diego Roleplay | 6,096 | Unknown |
-| **227** | Can You Pass A Driving Test? | 6,073 | Unknown | **228** | [UPDATE!] Toilet World Role… | 6,042 | Unknown |
-| **229** | [🎅⏳ PT.2] Azure Latch | 6,021 | Unknown | **230** | [🎄UPD] Unseen Liminality | 5,994 | Unknown |
-| **231** | (UPDATE) ❄️Half Blade❄️ | 6,023 | All | **232** | [RIDE OUTS] Bike Engine | 5,906 | Unknown |
-| **233** | [🌀] Drag An Egg | 5,840 | Unknown | **234** | [❄️] Troll Ragdoll Tower | 5,837 | Unknown |
-| **235** | [🎄EVENT] 🧟 Survive the Apoc… | 5,832 | Unknown | **236** | [PAGANI] Ghost Driver | 6,074 | All |
-| **237** | SHARP: Murderers VS Sheriffs | 5,811 | Unknown | **238** | [🎁] Dragon Adventures 🐉 | 5,808 | Unknown |
-| **239** | [🏆PART 2!] Operation Z-Day:… | 5,805 | Unknown | **240** | Kalye [BETA] | 5,798 | Unknown |
-| **241** | Lucky Block World | 5,785 | Unknown | **242** | DONT SPLASH | 5,758 | Unknown |
-| **243** | Paint and Hide! 🎨 | 6,047 | All | **244** | Escape Waves For Lucky Bloc… | 5,951 | All |
-| **245** | Chat is back | 5,734 | Unknown | **246** | Conquer The World WW2 [🎖️20… | 5,726 | Unknown |
-| **247** | 🍀 Tower Of Luck [1.8] | 5,649 | Unknown | **248** | [💬] Word Battle! | 5,637 | Unknown |
-| **249** | SIREN HEAD: LEGACY | 5,633 | Unknown | **250** | [💧] Flood a House | 5,616 | Unknown |
-| **251** | 🍂 Kemerovo RP | 5,593 | Unknown | **252** | [🌌 🦸] Anime Card Clash | 5,632 | All |
-| **253** | Giftsplosion | 5,618 | All | **254** | Maple Hospital 🍂 | 5,548 | Unknown |
-| **255** | (CHP 3) he ate them. [HORRO… | 5,722 | All | **256** | Lifeguard Sim🌊 | 5,492 | Unknown |
-| **257** | MIC UP 🔊 | 5,487 | Unknown | **258** | RoWorld [World PvP] | 5,463 | Unknown |
-| **259** | [DUNGEONS] Anime Champions X | 5,462 | Unknown | **260** | Pixel Zombie Arena🧟 | 5,428 | Unknown |
-| **261** | Silent Killer Simulator | 5,380 | Unknown | **262** | DONT SLIP | 5,212 | All |
-| **263** | Advanced Engine Simulator | 5,286 | Unknown | **264** | Wanted [🎁EVENT] | 5,267 | Unknown |
-| **265** | [XENON❄️] Tower Defense X: … | 5,249 | Unknown | **266** | [UPD] Musket Defender | 5,234 | Unknown |
-| **267** | ⛏️Dig to Escape | 5,212 | Unknown | **268** | 🩸Generic Blood Ragdoll Figh… | 5,183 | Unknown |
-| **269** | ❄️Build and Survive | 5,148 | Unknown | **270** | Ability Craft | 5,119 | Unknown |
-| **271** | Restaurant Tycoon 3 | 5,112 | Unknown | **272** | [⚔️ UPD] Ragdoll Playground | 5,077 | Unknown |
-| **273** | [UPD] Mini War | 5,227 | All | **274** | [🎄Christmas] River Hunter | 5,060 | Unknown |
-| **275** | Cold War [🎄] | 5,037 | Unknown | **276** | 🕺 Catalog Emote Tester | 5,008 | Unknown |
-| **277** | [🧪] Make Anything! | 5,008 | Unknown | **278** | [🐟CH 2] 100 Miles Down the … | 4,986 | Unknown |
-| **279** | [❄️] FIFA Super Soccer | 4,916 | Unknown | **280** | [🎇] Rebirth Champions: Ulti… | 4,858 | Unknown |
-| **281** | Color or Die 🎨 | 4,842 | Unknown | **282** | [FREE SHINJI + VERITY] Univ… | 4,834 | Unknown |
-| **283** | [ARCADE] Backrooms | 4,807 | Unknown | **284** | [🎄] Who is the killer? | 4,795 | Unknown |
-| **285** | Heavyweight Fishing | 4,793 | Unknown | **286** | ✨ Byteonix Avatar Editor | 4,766 | Unknown |
-| **287** | DONT SWIM 🚫🏊 | 4,758 | Unknown | **288** | Kitten Game 🐾 | 4,754 | Unknown |
-| **289** | Name Them All | 4,722 | Unknown | **290** | 🥧 Bake or Die 💀 | 4,699 | Unknown |
-| **291** | UNTITLED RPG | 4,688 | Unknown | **292** | 🎄PINKIE PROMISE [HORROR] | 4,677 | Unknown |
-| **293** | Society of Suspects | 4,647 | Unknown | **294** | [UPD] Realistic Ragdoll MMA… | 4,610 | Unknown |
-| **295** | Livetopia 🎄 RP | 4,609 | Unknown | **296** | [CHINOOK] War Tycoon | 4,591 | Unknown |
-| **297** | [3x WEEKEND] Farm Evolution | 4,573 | Unknown | **298** | ⚽ Jump To Steal Soccer Play… | 4,546 | Unknown |
-| **299** | IQ Test 🧠 | 4,524 | Unknown | **300** | Scary Shawarma Kiosk: the A… | 4,523 | Unknown |
+| **1** | [FREE 🎁] Blox Fruits | 964,529 | Unknown | **2** | Steal An Egg | 732,398 | Unknown |
+| **3** | Anime Pixel Legends | 720,558 | Unknown | **4** | Brookhaven 🎁RP | 376,759 | Unknown |
+| **5** | [🎄] Adopt Me! | 284,027 | Unknown | **6** | 99 Nights in the Forest 🔦 | 223,689 | Unknown |
+| **7** | Bee Swarm Simulator | 218,431 | Unknown | **8** | RIVALS | 208,562 | Unknown |
+| **9** | Murder Mystery 2 | 201,855 | Unknown | **10** | Chop a Tree and Grow an Egg… | 178,114 | Unknown |
+| **11** | Fisch🎄[✨MERRYLIGHT] | 177,004 | Unknown | **12** | Hyper Realistic Ragdoll | 104,913 | Unknown |
+| **13** | Thrift Off! | 100,528 | Unknown | **14** | Snipe For Animals | 99,695 | Unknown |
+| **15** | [❄️UPD] Fish It! 🐟 | 95,648 | Unknown | **16** | Steal an Anime Pack | 93,078 | Unknown |
+| **17** | [🧸] Roburbia [TODDLER UPDAT… | 90,200 | Unknown | **18** | 🎄 [SPOOKMAS] Pet Simulator … | 87,506 | Unknown |
+| **19** | The Strongest Battlegrounds | 87,232 | Unknown | **20** | 🎁 Dandy's World [Christmas] | 86,967 | Unknown |
+| **21** | One Block Horrors But Gun | 76,239 | Unknown | **22** | Volleyball Legends | 69,942 | Unknown |
+| **23** | Steal a Brainrot | 68,026 | Unknown | **24** | [🎅GAMEPASS RETURN]🎄Evade🎁 | 66,636 | Unknown |
+| **25** | Jujutsu Shenanigans | 65,035 | Unknown | **26** | [⏰UPDATE📖] Anime Adventures | 58,533 | Unknown |
+| **27** | [⏪REWIND] Toilet Tower Defe… | 57,072 | Unknown | **28** | Throw An Egg Into Space | 56,540 | Unknown |
+| **29** | [🎁 CHRISTMAS] Violence Dist… | 54,582 | Unknown | **30** | Catalog Avatar Creator | 54,420 | Unknown |
+| **31** | Fling Things and People | 52,882 | Unknown | **32** | คนใต้เนทีฟ - Native Souther… | 51,868 | Unknown |
+| **33** | [⛄] Grow a Garden 🌶️ | 50,477 | Unknown | **34** | [Pt 2] Horror Stories [The … | 49,153 | Unknown |
+| **35** | [👁️STALKER] Forsaken | 45,627 | Unknown | **36** | [SALE 🎁] Dress To Impress | 43,589 | Unknown |
+| **37** | 🎁Road to Area 51 | 41,479 | Unknown | **38** | [🎄] Voxel Wars | 41,442 | Unknown |
+| **39** | Sol's RNG x Ado [ XMAS UPDA… | 40,483 | Unknown | **40** | [🎁] The Last Train [Anomaly] | 37,768 | Unknown |
+| **41** | Build Your World! 🔨 | 36,994 | Unknown | **42** | [❄️] Crash Down a Hill ⛰️ | 36,762 | Unknown |
+| **43** | LifeTogether 🏠 RP | 33,943 | Unknown | **44** | (EVENT x BIG UPDATE 🎉) Drag… | 33,747 | Unknown |
+| **45** | Build a Bakery 🥐 | 33,269 | Unknown | **46** | Berry Avenue 🏠 RP | 31,691 | Unknown |
+| **47** | Driving Empire [🎁WINTERFEST… | 30,088 | Unknown | **48** | Siren: INVASION | 28,282 | Unknown |
+| **49** | 💰 Sneaky Thief [🎁] | 28,238 | Unknown | **50** | untitled monkey game | 28,229 | Unknown |
+| **51** | DON'T TRUST YOUR FRIENDS [S… | 27,929 | Unknown | **52** | [UPD! 🚀] Build an AI | 27,784 | Unknown |
+| **53** | GOOF [CHAPTER 2] | 27,333 | Unknown | **54** | ❄️ Horror One Block [GUNS] | 27,103 | Unknown |
+| **55** | Voxel Building Sandbox 🔨 | 25,739 | Unknown | **56** | Huss Valley [🦸‍♂️ vs Anime] | 25,346 | Unknown |
+| **57** | ❄️ Attack on Titan Revoluti… | 24,592 | Unknown | **58** | 🎃 KRN: Crosshair | 23,320 | Unknown |
+| **59** | Mukbang Game [XMAS]🎁🎄! | 23,233 | Unknown | **60** | [❄️] Ragdoll Soccer | 23,210 | Unknown |
+| **61** | [FPS] One Tap | 22,999 | Unknown | **62** | Patrol Sim | 22,940 | Unknown |
+| **63** | BlockSpin 🔪 | 22,824 | Unknown | **64** | [❄️] Reverse Tower Defense | 22,751 | Unknown |
+| **65** | [UPD 3.1] Ragdoll Prison | 22,382 | Unknown | **66** | [🎄] Illegal Soccer | 22,061 | Unknown |
+| **67** | Tower of Hell | 21,713 | Unknown | **68** | [❄️] Dead Rails | 21,333 | Unknown |
+| **69** | Dubai 🏡 RP [ADOPT A BABY! 👶] | 21,009 | Unknown | **70** | [🎄] Lethal Ape Experience | 20,670 | Unknown |
+| **71** | [🐉UPDATE❄️] Universal Tower… | 20,414 | Unknown | **72** | Tower Defense Simulator | 20,252 | Unknown |
+| **73** | [☃️S18] BedWars | 20,024 | Unknown | **74** | Slay or Nay 💅 | 19,295 | Unknown |
+| **75** | [🎄XMAS] Hideout | 19,099 | Unknown | **76** | 🎁 Creatures of Sonaria 🎄 Su… | 19,069 | Unknown |
+| **77** | [CHRISTMAS!] Practical Bask… | 19,034 | Unknown | **78** | 100% MURDERER | 18,890 | Unknown |
+| **79** | PorePop! Removes Blackheads… | 18,876 | Unknown | **80** | 13 Days to Escape | 18,658 | Unknown |
+| **81** | obby but you shrink every s… | 18,298 | Unknown | **82** | 🚨BARRY'S PRISON RUN! 🔥 [MEG… | 18,174 | Unknown |
+| **83** | 3008 [2.75] | 18,114 | Unknown | **84** | [❄️] BloxStrike | 17,470 | Unknown |
+| **85** | Clean a Pool!💦 | 17,090 | Unknown | **86** | [SECRET LAB🧪] Half Punch | 17,072 | Unknown |
+| **87** | [📸PICTURE DAY] Be a teacher! | 16,960 | Unknown | **88** | Cross Country 🚗 [Road Trip] | 16,805 | Unknown |
+| **89** | [🎁ULTIMATES!] Hypershot | 16,749 | Unknown | **90** | 🛍️ My Avatar! | 16,190 | Unknown |
+| **91** | [🎅] Squid Game X | 16,141 | Unknown | **92** | [❄️CHRISTMAS🎁] Anime Crusad… | 16,030 | Unknown |
+| **93** | Unstable SMP FFA | 15,934 | Unknown | **94** | [❄️] KNIFE DUELS | 15,829 | Unknown |
+| **95** | survive simulator | 15,702 | Unknown | **96** | Blade Ball | 15,605 | Unknown |
+| **97** | Scientists reveal the hi | 15,342 | Unknown | **98** | [🎄] Board Of Hell | 15,084 | Unknown |
+| **99** | Real Plane Damage [CRASH PH… | 14,739 | Unknown | **100** | [SBR] STAND OUT | 14,650 | Unknown |
+| **101** | Destroy Planets for Powers! | 14,165 | Unknown | **102** | Real Physics Destruction | 13,950 | Unknown |
+| **103** | ❄️[DUELS] Murderers VS Sher… | 13,524 | Unknown | **104** | Emergency Hamburg | 13,212 | Unknown |
+| **105** | 50 Player Musical Chairs | 13,193 | Unknown | **106** | [X15] +1 Speed Keyboard Esc… | 13,173 | Unknown |
+| **107** | [🎄XMAS] Skibidi Tower Defen… | 13,107 | Unknown | **108** | [🎄] Animal Hospital (Anomal… | 13,020 | Unknown |
+| **109** | Gacha Online ❄️ RP | 13,013 | Unknown | **110** | 100 Days at Sea | 13,004 | Unknown |
+| **111** | [X2🎄XMAS☃️]💥Super Power Tra… | 12,815 | Unknown | **112** | Dreamville 🏡 RP [Winter! ❄️] | 12,619 | Unknown |
+| **113** | 🎄 Timebomb Duels [Alpha] | 12,561 | Unknown | **114** | [UPD🎄] Knife VS Gun DUELS | 12,432 | Unknown |
+| **115** | MVSD / Murderers VS Sheriff… | 12,375 | Unknown | **116** | Realistic Bike Crashes | 12,313 | Unknown |
+| **117** | Stay the Night | 12,303 | Unknown | **118** | [CHAPTER 2] NIGHT WITH OPAH | 12,119 | Unknown |
+| **119** | [🎄] 🧈 Stack A Butter Squish… | 12,105 | Unknown | **120** | [UPD🎅] Slap Volleyball! | 11,800 | Unknown |
+| **121** | 🎀 Catalog Avatar Runway | 11,743 | Unknown | **122** | [🎄 CHRISTMAS] Raise a Baby … | 11,516 | Unknown |
+| **123** | [WINTER] Dummy Lab❄️ | 11,495 | Unknown | **124** | Moped Drag [UPDATE 🏍️] | 11,463 | Unknown |
+| **125** | Kaiju Alpha | 11,417 | Unknown | **126** | ☃️Flee the Facility🍭 | 11,398 | Unknown |
+| **127** | Metro Life 🎄 City RP | 11,338 | Unknown | **128** | portal tag | 11,208 | Unknown |
+| **129** | [❄️ MARBLES] Ink Game | 11,108 | Unknown | **130** | Throw Food For Animals | 11,102 | Unknown |
+| **131** | Trending Emote Dance | 10,917 | Unknown | **132** | a dusty trip [📜QUEST] | 10,855 | Unknown |
+| **133** | [CHRIS PRINCE] Blue Lock: R… | 10,676 | Unknown | **134** | [🌎] Crash Engine | 10,559 | Unknown |
+| **135** | TROLL Hug Tower | 10,545 | Unknown | **136** | Coded Fashion Show | 10,524 | Unknown |
+| **137** | [ACT 0🔥] Heaven Incremental… | 10,467 | Unknown | **138** | Roll for Cars [🏎️] | 10,402 | Unknown |
+| **139** | Climb Keyboard Dumpling Tow… | 10,324 | Unknown | **140** | [🎊] Deagle Arena | 10,259 | Unknown |
+| **141** | DOORS 👁️ | 10,190 | Unknown | **142** | Re://Adventures [UPD 1 🔥 ] | 10,125 | Unknown |
+| **143** | Don't Press The Button 7 | 10,043 | Unknown | **144** | Steve the Craftsman | 9,986 | Unknown |
+| **145** | [Duels!] Block PVP | 9,935 | Unknown | **146** | [🛡️CLANS + UPD 5.5] Anime P… | 9,847 | Unknown |
+| **147** | FERAL 🐺 Animal Survival | 9,794 | Unknown | **148** | ABA | 9,761 | Unknown |
+| **149** | +1 Skinny Per Step | 9,727 | Unknown | **150** | NewSmith 🏡 RP | 9,698 | Unknown |
+| **151** | [💈] Barber Empire | 9,685 | Unknown | **152** | [🎄] fight in a town | 9,650 | Unknown |
+| **153** | [4 PLAYER🪑] Build Your Anim… | 9,626 | Unknown | **154** | The Forge [🎄] | 9,620 | Unknown |
+| **155** | [KJ + VIRUS OVERLORD] Legen… | 9,619 | Unknown | **156** | [🎄WORKSHOP] Criminal Simula… | 9,610 | Unknown |
+| **157** | [🎁] Drill to Earth’s Core 🌎 | 9,591 | Unknown | **158** | [CHRISTMAS] Guts & Blackpow… | 9,544 | Unknown |
+| **159** | Build A Boat For Treasure | 9,535 | Unknown | **160** | [SCP-096] MM2 of The Monste… | 9,533 | Unknown |
+| **161** | Trap and Bait | 9,430 | Unknown | **162** | [❄️Xmas P2] Sniper Arena | 9,365 | Unknown |
+| **163** | Natural Disaster Survival | 9,300 | Unknown | **164** | just an innocent game | 9,284 | Unknown |
+| **165** | MOUSE [CHAPTERS 1 & 2] | 9,276 | Unknown | **166** | 💥 Extreme Gear Troll Tower | 9,225 | Unknown |
+| **167** | 🎥My Movie | 9,216 | Unknown | **168** | Flip for Profit [Auctions 🎩] | 9,154 | Unknown |
+| **169** | Anime Ability Arena | 9,138 | Unknown | **170** | Rideout Gang [CHAPTER 3] | 9,040 | Unknown |
+| **171** | [EAGLE 🦅] untitled boxing g… | 8,987 | Unknown | **172** | Escape Running Head | 8,930 | Unknown |
+| **173** | RoChess! | 8,854 | Unknown | **174** | 🌎 In This World | 8,784 | Unknown |
+| **175** | [🐉UPD 11 PART 1🎃] King Lega… | 8,783 | Unknown | **176** | [CHRISTMAS🎄] Shinobi Origins | 8,625 | Unknown |
+| **177** | [🎄CHRISTMAS] Fatal Baboons | 8,583 | Unknown | **178** | [🎄] Neighbors 🔊 | 8,478 | Unknown |
+| **179** | Team School Breakout! (TEAM… | 8,449 | Unknown | **180** | Troll Grab Tower [FREE ESCA… | 8,391 | Unknown |
+| **181** | [NOW] Ability Arena 💥 | 8,312 | Unknown | **182** | 🔪Survive the Killer! | 8,291 | Unknown |
+| **183** | [❄️] Murder Mystery DUELS | 8,247 | Unknown | **184** | Realistic Street Soccer | 8,226 | Unknown |
+| **185** | Salon de Fiestas | 8,086 | Unknown | **186** | [🎄2X] Anime Dimensions | 8,078 | Unknown |
+| **187** | A desrt [SANDBOX] | 8,062 | Unknown | **188** | Turbo Soccer ⚽ [🎁CHRISTMAS] | 7,956 | Unknown |
+| **189** | BloxNG [CRASH PHYSICS] 💥 | 7,938 | Unknown | **190** | Bloody Ragdoll Physics 🩸 | 7,870 | Unknown |
+| **191** | Grow Wings! | 7,856 | Unknown | **192** | Clip It 😂🎬👗 | 7,852 | Unknown |
+| **193** | Would You Rather: Boys & Gi… | 7,818 | Unknown | **194** | [🎄XMAS] Ascendia Online | 7,800 | Unknown |
+| **195** | TROLL Hug Glass Bridge | 7,800 | Unknown | **196** | Main Street 🏡RP [ ❄️UPDATE ] | 7,758 | Unknown |
+| **197** | Secret Staycation | 7,706 | Unknown | **198** | Build Your Dreams!  🔨 | 7,698 | Unknown |
+| **199** | Superhero Arena | 7,673 | Unknown | **200** | One Block Horrors But Gun | 7,617 | Unknown |
+| **201** | Jailbreak [💰] | 7,509 | Unknown | **202** | [❄️] Find The Anomaly | 7,497 | Unknown |
+| **203** | Piggy [SEASON PART II & 2XP] | 7,378 | Unknown | **204** | [🔥GEAR 4🔥] Grand Piece Onli… | 7,350 | Unknown |
+| **205** | [🎁] Murder Duels | 7,314 | Unknown | **206** | Baddies 💅 | 7,297 | Unknown |
+| **207** | KILLSTREAK | 7,250 | Unknown | **208** | Fling Things and People: Mo… | 7,237 | Unknown |
+| **209** | Can You Pass A Driving Test? | 7,199 | Unknown | **210** | [🎄] Zombie Rush Survival 🧟‍… | 7,194 | Unknown |
+| **211** | Ragdoll Wars! | 7,127 | Unknown | **212** | Clean The Ballpit! | 7,039 | Unknown |
+| **213** | (🎄UPDATE🎁) Car Driving Indo… | 6,986 | Unknown | **214** | [🎄 XMAS] Slap Battles👏 | 6,981 | Unknown |
+| **215** | [🎁Christmas🎁] Southern Mudd… | 6,911 | Unknown | **216** | [EVENT] Fish for Secret Ani… | 6,874 | Unknown |
+| **217** | Murderers vs Sheriffs 2 | 6,870 | Unknown | **218** | Warrior Cats: Ultimate Edit… | 6,827 | Unknown |
+| **219** | [HEIST] San Diego Roleplay | 6,802 | Unknown | **220** | [💆‍♀️] Welcome to Bloxburg | 6,684 | Unknown |
+| **221** | Eleons [🎉BETA] | 6,660 | Unknown | **222** | [🎅XMAS] Bubble Gum Simulato… | 6,643 | Unknown |
+| **223** | [RIDE OUTS] Bike Engine | 6,589 | Unknown | **224** | [🎅⏳ PT.2] Azure Latch | 6,562 | Unknown |
+| **225** | Conquer The World WW2 [🎖️20… | 6,535 | Unknown | **226** | [⚔️SCYTHE] Dueling Grounds | 6,534 | Unknown |
+| **227** | [UPDATE!] Toilet World Role… | 6,507 | Unknown | **228** | Maple Hospital 🍂 | 6,451 | Unknown |
+| **229** | Lifeguard Sim🌊 | 6,342 | Unknown | **230** | Escape Waves For Lucky Bloc… | 6,330 | Unknown |
+| **231** | SHARP: Murderers VS Sheriffs | 6,293 | Unknown | **232** | (UPDATE) ❄️Half Blade❄️ | 6,267 | Unknown |
+| **233** | Paint and Hide! 🎨 | 6,230 | Unknown | **234** | Prison Life | 6,208 | Unknown |
+| **235** | [🌀] Drag An Egg | 6,200 | Unknown | **236** | [DUNGEONS] Anime Champions X | 6,178 | Unknown |
+| **237** | [PAGANI] Ghost Driver | 6,178 | Unknown | **238** | ⛏️ My Anime Mine | 6,109 | Unknown |
+| **239** | [🎁] Dragon Adventures 🐉 | 6,103 | Unknown | **240** | DONT SPLASH | 6,102 | Unknown |
+| **241** | [❄️] Troll Ragdoll Tower | 6,100 | Unknown | **242** | RoWorld [World PvP] | 6,079 | Unknown |
+| **243** | [💧] Flood a House | 6,042 | Unknown | **244** | (CHP 3) he ate them. [HORRO… | 6,005 | Unknown |
+| **245** | ⛏️Dig to Escape | 5,973 | Unknown | **246** | 🍂 Kemerovo RP | 5,937 | Unknown |
+| **247** | Kalye [BETA] | 5,819 | Unknown | **248** | SIREN HEAD: LEGACY | 5,816 | Unknown |
+| **249** | Ninja Civilization [SAGE MO… | 5,809 | Unknown | **250** | Lucky Block World | 5,785 | Unknown |
+| **251** | [🎄UPD] Unseen Liminality | 5,780 | Unknown | **252** | Giftsplosion | 5,768 | Unknown |
+| **253** | DONT SLIP | 5,755 | Unknown | **254** | [UPD] Musket Defender | 5,754 | Unknown |
+| **255** | Chat is back | 5,734 | Unknown | **256** | [🐟CH 2] 100 Miles Down the … | 5,726 | Unknown |
+| **257** | [🌌 🦸] Anime Card Clash | 5,699 | Unknown | **258** | Wanted [🎁EVENT] | 5,679 | Unknown |
+| **259** | [XENON❄️] Tower Defense X: … | 5,674 | Unknown | **260** | [🏆PART 2!] Operation Z-Day:… | 5,669 | Unknown |
+| **261** | 🍀 Tower Of Luck [1.8] | 5,649 | Unknown | **262** | Cold War [🎄] | 5,642 | Unknown |
+| **263** | [💬] Word Battle! | 5,637 | Unknown | **264** | Restaurant Tycoon 3 | 5,621 | Unknown |
+| **265** | Heavyweight Fishing | 5,606 | Unknown | **266** | ❄️Build and Survive | 5,587 | Unknown |
+| **267** | [❄️] FIFA Super Soccer | 5,557 | Unknown | **268** | Advanced Engine Simulator | 5,461 | Unknown |
+| **269** | DONT SWIM 🚫🏊 | 5,441 | Unknown | **270** | [🧪] Make Anything! | 5,438 | Unknown |
+| **271** | [🎄Christmas] River Hunter | 5,434 | Unknown | **272** | Pixel Zombie Arena🧟 | 5,425 | Unknown |
+| **273** | Silent Killer Simulator | 5,423 | Unknown | **274** | Color or Die 🎨 | 5,409 | Unknown |
+| **275** | Ability Craft | 5,381 | Unknown | **276** | [UPD] Realistic Ragdoll MMA… | 5,344 | Unknown |
+| **277** | [🎄EVENT] 🧟 Survive the Apoc… | 5,327 | Unknown | **278** | UNTITLED RPG | 5,319 | Unknown |
+| **279** | [FREE SHINJI + VERITY] Univ… | 5,310 | Unknown | **280** | 🕺 Catalog Emote Tester | 5,297 | Unknown |
+| **281** | [UPD] Mini War | 5,294 | Unknown | **282** | Scary Shawarma Kiosk: the A… | 5,246 | Unknown |
+| **283** | [CHINOOK] War Tycoon | 5,212 | Unknown | **284** | 🩸Generic Blood Ragdoll Figh… | 5,183 | Unknown |
+| **285** | [🎄] Who is the killer? | 5,154 | Unknown | **286** | ✨ Byteonix Avatar Editor | 5,096 | Unknown |
+| **287** | [🚑MEDICAL] Ragdoll Restaura… | 5,092 | Unknown | **288** | Rainbow Friends | 5,088 | Unknown |
+| **289** | [ARCADE] Backrooms | 5,084 | Unknown | **290** | Kitten Game 🐾 | 5,077 | Unknown |
+| **291** | [❄️AURA] Phonk Edit Tower 🎶 | 5,077 | Unknown | **292** | [⚔️ UPD] Ragdoll Playground | 5,077 | Unknown |
+| **293** | IQ Test 🧠 | 5,047 | Unknown | **294** | Livetopia 🎄 RP | 5,044 | Unknown |
+| **295** | Name Them All | 5,040 | Unknown | **296** | Chaos Jenga | 5,035 | Unknown |
+| **297** | [🎇] Rebirth Champions: Ulti… | 4,932 | Unknown | **298** | [🎄] Sell Fries! [Anomaly] 🍟 | 4,921 | Unknown |
+| **299** | Tower of Coffee (Coffee Tow… | 4,872 | Unknown | **300** | 🥧 Bake or Die 💀 | 4,850 | Unknown |
